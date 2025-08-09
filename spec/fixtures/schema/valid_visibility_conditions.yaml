@@ -1,0 +1,13 @@
+id: conditional_test
+title: Conditional Test
+questions:
+  - id: base_question
+    text: Base question
+    type: boolean
+  - id: conditional_question
+    text: Conditional question
+    type: text
+    visibility_condition:
+      type: value_check
+      question_id: base_question
+      value: true 

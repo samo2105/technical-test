@@ -1,0 +1,29 @@
+id: comprehensive_test
+title: Comprehensive Test
+questions:
+  - id: text_q
+    text: Text question
+    type: text
+    min_length: 1
+    max_length: 100
+  - id: checkbox_q
+    text: Checkbox question
+    type: checkbox
+    options:
+      - label: Option 1
+        value: opt1
+      - label: Option 2
+        value: opt2
+    none_of_above: true
+    other_option: true
+  - id: radio_q
+    text: Radio question
+    type: radio
+    preset: genders
+  - id: dropdown_q
+    text: Dropdown question
+    type: dropdown
+    preset: us_states
+  - id: boolean_q
+    text: Boolean question
+    type: boolean 

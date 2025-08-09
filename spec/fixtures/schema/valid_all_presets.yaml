@@ -1,0 +1,19 @@
+id: preset_test
+title: Preset Test
+questions:
+  - id: ethnicity_q
+    text: Ethnicity
+    type: checkbox
+    preset: ethnicities
+  - id: gender_q
+    text: Gender
+    type: radio
+    preset: genders
+  - id: state_q
+    text: State
+    type: dropdown
+    preset: us_states
+  - id: country_q
+    text: Country
+    type: dropdown
+    preset: countries 

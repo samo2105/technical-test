@@ -1,0 +1,92 @@
+id: complex_conditions_test
+title: Complex Visibility Conditions Test
+questions:
+  - id: base_question
+    text: Do you want to continue?
+    type: boolean
+
+  - id: age
+    text: What is your age?
+    type: text
+    min_length: 1
+    max_length: 3
+    visibility_condition:
+      type: value_check
+      question_id: base_question
+      value: true
+
+  - id: category
+    text: Which category applies?
+    type: radio
+    options:
+      - label: Student
+        value: student
+      - label: Professional
+        value: professional
+      - label: Retired
+        value: retired
+    visibility_condition:
+      type: value_check
+      question_id: base_question
+      value: true
+
+  - id: student_info
+    text: What is your field of study?
+    type: text
+    max_length: 100
+    visibility_condition:
+      type: and
+      conditions:
+        - type: value_check
+          question_id: base_question
+          value: true
+        - type: value_check
+          question_id: category
+          value: student
+
+  - id: professional_info
+    text: What is your profession?
+    type: text
+    max_length: 100
+    visibility_condition:
+      type: and
+      conditions:
+        - type: value_check
+          question_id: base_question
+          value: true
+        - type: value_check
+          question_id: category
+          value: professional
+
+  - id: not_student_benefits
+    text: Do you receive any benefits?
+    type: boolean
+    visibility_condition:
+      type: and
+      conditions:
+        - type: value_check
+          question_id: base_question
+          value: true
+        - type: not
+          condition:
+            type: value_check
+            question_id: category
+            value: student
+
+  - id: young_or_old
+    text: Select your age group
+    type: checkbox
+    options:
+      - label: Under 25
+        value: young
+      - label: Over 65
+        value: old
+    visibility_condition:
+      type: or
+      conditions:
+        - type: value_check
+          question_id: category
+          value: student
+        - type: value_check
+          question_id: category
+          value: retired 

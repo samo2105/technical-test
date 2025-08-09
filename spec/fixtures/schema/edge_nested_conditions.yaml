@@ -1,0 +1,22 @@
+id: nested_conditions
+title: Nested Conditions
+questions:
+  - id: deeply_nested
+    text: Deeply nested condition
+    type: text
+    visibility_condition:
+      type: and
+      conditions:
+        - type: or
+          conditions:
+            - type: value_check
+              question_id: q1
+              value: yes
+            - type: not
+              condition:
+                type: value_check
+                question_id: q2
+                value: no
+        - type: value_check
+          question_id: q3
+          value: true 

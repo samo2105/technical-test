@@ -1,0 +1,8 @@
+id: test_questionnaire
+title: Test Questionnaire
+questions:
+  - id: conditional_q
+    text: Conditional question
+    type: text
+    visibility_condition:
+      type: and 

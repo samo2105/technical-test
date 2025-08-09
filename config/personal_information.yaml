@@ -1,0 +1,31 @@
+id: personal_information
+title: Personal Information
+questions:
+  - id: name
+    text: What is your name?
+    type: text
+    min_length: 10
+    max_length: 100
+
+  - id: have_alias
+    text: Do you have an alias?
+    type: boolean
+
+  - id: alias
+    text: What is your alias?
+    type: text
+    max_length: 200
+    visibility_condition:
+      type: value_check
+      question_id: have_alias
+      value: true
+
+  - id: gender
+    text: What is your gender?
+    type: radio
+    preset: genders
+
+  - id: ethnicity
+    text: Select all that apply.
+    type: checkbox
+    preset: ethnicities 

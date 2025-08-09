@@ -1,0 +1,15 @@
+id: or_test
+title: OR Test
+questions:
+  - id: conditional_q
+    text: Conditional question
+    type: text
+    visibility_condition:
+      type: or
+      conditions:
+        - type: value_check
+          question_id: q1
+          value: option1
+        - type: value_check
+          question_id: q2
+          value: option2 

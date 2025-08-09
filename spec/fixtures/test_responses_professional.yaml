@@ -1,0 +1,6 @@
+complex_conditions_test:
+  base_question: true
+  age: "35"
+  category: professional
+  professional_info: Software Engineer
+  not_student_benefits: false 

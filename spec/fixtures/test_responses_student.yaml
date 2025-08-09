@@ -1,0 +1,6 @@
+complex_conditions_test:
+  base_question: true
+  age: "22"
+  category: student
+  student_info: Computer Science
+  young_or_old: ["young"] 

@@ -1,0 +1,24 @@
+id: condition_value_types
+title: Condition Value Types
+questions:
+  - id: string_condition
+    text: String condition
+    type: text
+    visibility_condition:
+      type: value_check
+      question_id: base_q
+      value: string_value
+  - id: number_condition
+    text: Number condition
+    type: text
+    visibility_condition:
+      type: value_check
+      question_id: base_q
+      value: 123
+  - id: boolean_condition
+    text: Boolean condition
+    type: text
+    visibility_condition:
+      type: value_check
+      question_id: base_q
+      value: false 

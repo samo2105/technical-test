@@ -1,0 +1,21 @@
+id: and_test
+title: AND Test
+questions:
+  - id: q1
+    text: Question 1
+    type: boolean
+  - id: q2
+    text: Question 2
+    type: text
+  - id: conditional_q
+    text: Conditional question
+    type: text
+    visibility_condition:
+      type: and
+      conditions:
+        - type: value_check
+          question_id: q1
+          value: true
+        - type: value_check
+          question_id: q2
+          value: show 

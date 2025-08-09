@@ -1,0 +1,38 @@
+id: about_the_situation
+title: About the Situation
+questions:
+  - id: which_situation
+    text: Which situation best applies to you?
+    type: radio
+    options:
+      - label: Domestic Violence
+        value: dv
+      - label: Sexual Assault
+        value: sa
+
+  - id: live_in_us
+    text: Do you live in the US?
+    type: boolean
+
+  - id: state
+    text: What state do you live in?
+    type: dropdown
+    preset: us_states
+    visibility_condition:
+      type: and
+      conditions:
+        - type: value_check
+          question_id: live_in_us
+          value: true
+        - type: value_check
+          question_id: which_situation
+          value: dv
+
+  - id: country
+    text: What country do you live in?
+    type: dropdown
+    preset: countries
+    visibility_condition:
+      type: value_check
+      question_id: live_in_us
+      value: false 

@@ -1,0 +1,13 @@
+id: value_types_test
+title: Value Types Test
+questions:
+  - id: mixed_options
+    text: Mixed options
+    type: radio
+    options:
+      - label: String value
+        value: string
+      - label: Number value
+        value: 42
+      - label: Boolean value
+        value: true 
